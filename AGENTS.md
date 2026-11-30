@@ -145,16 +145,16 @@ La referencia de movimiento es la landing "Halden". Tomamos su **mecánica**, no
 ### 1. Hero — fondo blanco con resplandor celeste/azul suave desde arriba
 - Titular (78 px; celular 44 px en 4 líneas): **"Kinesiología *a tu medida*, / de la lesión al alta"** ("a tu medida" en blanco).
 - Bajada (19 px; celular 16): "Lic. Pablo Gago, Kinesiólogo y Fisiatra." (una sola línea)
-- Estadísticas (grilla con línea superior y divisores verticales, `--linea`): **+15** años de experiencia · **7** especialidades · **1 a 1** atención personalizada. Números 44 px (celular 30), etiquetas 14 (celular 12, en 2 líneas). *(TODO: confirmar con Pablo.)*
+- Estadísticas (grilla de 2 columnas con línea superior y divisor vertical, `--linea`): **+15** años de experiencia · **1 a 1** atención personalizada. Números 44 px (celular 30), etiquetas 14 (celular 12, en 2 líneas). *(TODO: confirmar con Pablo.)*
 - Botón "Reservar turno" (WhatsApp). Escritorio: abajo a la izquierda. Celular: debajo de las estadísticas.
 - Foto de Pablo con brazos cruzados (PNG sin fondo) a la derecha, apoyada en el borde inferior.
 
 ### 2. Propuesta — fondo celeste plano
-- Frase centrada (52 px; celular 31): "Evalúo tu caso, diseño tu plan, te trato en cada sesión, ajusto según tu evolución y te acompaño ***hasta que vuelvas a moverte sin dolor***" (final en blanco).
+- Frase centrada (52 px; celular 31): "Hago una evaluación personalizada, diseño un tratamiento según tus necesidades y te acompaño ***hasta que vuelvas a tus actividades de la vida diaria***" (final en blanco).
 
 ### 3. Sobre mí — bloque azul noche (59 % izq.) + foto a sangre (der.)
 - Línea vertical fina a la izquierda y línea horizontal bajo el titular (blanco 16 %).
-- Titular blanco (44 px; celular 34): **"Mi trabajo: que / vuelvas a moverte"**.
+- Titular blanco (44 px; celular 34): **"Mi trabajo: prevenir, / rehabilitar y recuperar"**.
 - Filas (etiqueta 17 px | párrafo 14 px; la primera frase en blanco 500, el resto en `--texto-claro-secundario`):
   - **Formación** — "**Licenciado en Kinesiología y Fisiatría** por la Universidad de Buenos Aires (UBA)."
   - **Mi enfoque** — "**Atención humana y basada en evidencia.** Diseño cada plan a medida de tu cuerpo y tus objetivos."
@@ -162,15 +162,16 @@ La referencia de movimiento es la landing "Halden". Tomamos su **mecánica**, no
 
 ### 4. Servicios — fondo blanco
 - Titular centrado (56 px; celular 36): **"¿En qué te puedo ayudar?"**
-- Acordeón **sin números, sin separadores, sin botón**. Escritorio 2 columnas (4 + 3); celular 1 columna. Nombre 24 px (celular 20) + chevron fino a la derecha; descripción 16 px (celular 15) en `--texto-secundario`.
+- Acordeón **sin números, sin separadores, sin botón**. Escritorio 2 columnas (4 + 4); celular 1 columna. Nombre 24 px (celular 20) + chevron fino a la derecha; descripción 16 px (celular 15) en `--texto-secundario`.
 - Orden y textos (*a validar con Pablo*):
-  1. **Rehabilitación física** — Te ayudo a recuperar el movimiento y la función de tu cuerpo después de una lesión, una cirugía o un tiempo de inactividad, con ejercicios guiados y progresivos.
-  2. **Fisioterapia** — Uso agentes físicos como ultrasonido, magnetoterapia y electroanalgesia para aliviar el dolor y acelerar la recuperación de los tejidos.
-  3. **Kinesioterapia** — Trabajo con ejercicios terapéuticos para que recuperes movilidad, fuerza y control en tu día a día.
-  4. **Rehabilitación deportiva** — Te acompaño desde la lesión hasta la vuelta al entrenamiento, con una readaptación específica para tu deporte.
-  5. **Acupuntura** — Desde la medicina tradicional china, estimulo puntos específicos del cuerpo para aliviar el dolor de forma natural.
-  6. **Taping neuromuscular** — Aplico un vendaje terapéutico que da soporte y estabilidad a músculos y articulaciones sin limitar tu movimiento.
-  7. **Método 3 Escuadras** (**siempre último**) — Un método de reeducación postural con el que trabajo desequilibrios del cuerpo para aliviar dolores de espalda, cuello y articulaciones.
+  1. **Kinefilaxia** — Trabajo en la prevención de lesiones a través del movimiento, el ejercicio adaptado y hábitos posturales saludables para cuidar tu cuerpo en el día a día.
+  2. **Rehabilitación física** — Te ayudo a recuperar el movimiento y la función de tu cuerpo después de una lesión, una cirugía o un tiempo de inactividad, con ejercicios guiados y progresivos.
+  3. **Fisioterapia** — Uso agentes físicos como ultrasonido, magnetoterapia y electroanalgesia para brindar alivio y acelerar la recuperación de los tejidos.
+  4. **Kinesioterapia** — Trabajo con ejercicios terapéuticos para que recuperes movilidad, fuerza y control en tu día a día.
+  5. **Rehabilitación deportiva** — Te acompaño desde la lesión hasta la vuelta al entrenamiento, con una readaptación específica para tu deporte.
+  6. **Acupuntura** — Desde la medicina tradicional china, estimulo puntos específicos del cuerpo para generar alivio y bienestar de forma natural.
+  7. **Taping neuromuscular** — Aplico un vendaje terapéutico que da soporte y estabilidad a músculos y articulaciones sin limitar tu movimiento.
+  8. **Método 3 Escuadras** (**siempre último**) — Un método de reeducación postural con el que trabajo desequilibrios del cuerpo para aliviar tensiones y molestias en espalda, cuello y articulaciones.
 
 ### 5. Testimonios — degradé `--fondo-claro` → `--celeste-35`
 - Ícono de comillas (SVG azul noche), cita grande (44 px; celular 28), autor con avatar circular celeste con iniciales.
@@ -218,7 +219,7 @@ Footer (834 × 657): marca en x 48, y 64. Botón invertido en y 184. Las 3 colum
 
 ## 9. Enlaces y datos
 
-- **WhatsApp (todos los "Reservar turno"):** `https://wa.me/5491156426761?text=Hola%20Pablo%2C%20quisiera%20reservar%20un%20turno.`
+- **WhatsApp (todos los "Reservar turno", centralizado en `src/data/contacto.ts`):** `https://wa.me/5491156426761?text=Hola%20Pablo%2C%20quisiera%20reservar%20un%20turno.%0ANombre%20y%20apellido%3A%20%0AEdad%3A%20%0AMotivo%20de%20consulta%3A%20`
 - **Google Maps (embed del mapa, usar exactamente este `src`):** `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.826567849294!2d-58.5095708!3d-34.6338228!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcc8355a355a4d%3A0x8a52623b37592bb8!2sC.%20Irigoyen%20642%2C%20C1407CAP%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1795525368644!5m2!1ses!2sar`
 - **Botón "Ver en Google Maps":** `https://www.google.com/maps/place/C.+Irigoyen+642,+C1407CAP+CABA/@-34.6338228,-58.5095708,17z`
 - **Email:** `mailto:licpablogago@hotmail.com`
