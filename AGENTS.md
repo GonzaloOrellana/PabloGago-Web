@@ -150,14 +150,14 @@ La referencia de movimiento es la landing "Halden". Tomamos su **mecánica**, no
 - Foto de Pablo con brazos cruzados (PNG sin fondo) a la derecha, apoyada en el borde inferior.
 
 ### 2. Propuesta — fondo celeste plano
-- Frase centrada (52 px; celular 31): "Hago una evaluación personalizada, diseño un tratamiento según tus necesidades y te acompaño ***hasta que vuelvas a tus actividades de la vida diaria***" (final en blanco).
+- Frase centrada (52 px; celular 31): "Hago una evaluación personalizada, diseño un tratamiento según tus necesidades y te acompaño ***hasta que vuelvas a tu vida diaria***" (final en blanco).
 
 ### 3. Sobre mí — bloque azul noche (59 % izq.) + foto a sangre (der.)
 - Línea vertical fina a la izquierda y línea horizontal bajo el titular (blanco 16 %).
 - Titular blanco (44 px; celular 34): **"Mi trabajo: prevenir, / rehabilitar y recuperar"**.
 - Filas (etiqueta 17 px | párrafo 14 px; la primera frase en blanco 500, el resto en `--texto-claro-secundario`):
   - **Formación** — "**Licenciado en Kinesiología y Fisiatría** por la Universidad de Buenos Aires (UBA)."
-  - **Mi enfoque** — "**Atención humana y basada en evidencia.** Diseño cada plan a medida de tu cuerpo y tus objetivos."
+  - **Mi enfoque** — "**Atención humana y basada en evidencia.** Diseño cada tratamiento a medida de tu cuerpo y tus objetivos."
 - Foto: Pablo atendiendo a una paciente. Celular: texto arriba, foto a lo ancho abajo.
 
 ### 4. Servicios — fondo blanco
