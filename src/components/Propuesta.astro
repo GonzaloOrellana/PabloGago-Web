@@ -12,8 +12,8 @@
       <br class="solo-escritorio" /> armo tu tratamiento y te acompaño
       <br class="solo-escritorio" />{" "}
       <span class="propuesta__resaltado">
-        hasta que vuelvas a las
-        <br class="solo-escritorio" /> actividades de tu vida diaria
+        hasta que vuelvas a las actividades
+        <br class="solo-escritorio" /> de tu vida diaria
       </span>
     </h2>
   </div>
@@ -160,7 +160,7 @@
     }
   }
 
-  /* Tablet (640–1023 px; base 834 px): 44 px, interlineado 1.18, ancho 690 px, centrado */
+  /* Tablet (640–1023 px; base 834 px): 44 px, interlineado 1.18, 5 líneas balanceadas */
   @media (min-width: 640px) and (max-width: 1023px) {
     .propuesta__fija {
       height: 100svh;
@@ -171,8 +171,8 @@
       /* 38 px en 640 px → 44 px exactos en 834 px → 48 px en 1023 px */
       font-size: clamp(2.375rem, 1.138rem + 3.093vw, 3rem);
       line-height: 1.18;
-      /* 690 px exactos a 44 px */
-      max-width: 15.682em;
+      /* ~600 px a 44 px para repartir las 5 líneas de forma pareja sin huecos */
+      max-width: 13.6em;
     }
   }
 
