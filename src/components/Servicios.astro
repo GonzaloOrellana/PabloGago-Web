@@ -1,6 +1,7 @@
 ---
 // TODO: validar los textos y descripciones de los servicios con Pablo.
-const columnaIzquierda = [
+// El Método 3 Escuadras va siempre último.
+const servicios = [
   {
     id: "kinefilaxia",
     nombre: "Kinefilaxia",
@@ -25,10 +26,6 @@ const columnaIzquierda = [
     descripcion:
       "Trabajo con ejercicios terapéuticos para que recuperes movilidad, fuerza y control en tu día a día.",
   },
-];
-
-// El Método 3 Escuadras va siempre último.
-const columnaDerecha = [
   {
     id: "rehabilitacion-deportiva",
     nombre: "Rehabilitación deportiva",
@@ -48,6 +45,12 @@ const columnaDerecha = [
       "Aplico un vendaje terapéutico que da soporte y estabilidad a músculos y articulaciones sin limitar tu movimiento.",
   },
   {
+    id: "rehabilitacion-vestibular",
+    nombre: "Rehabilitación vestibular",
+    descripcion:
+      "Terapia basada en ejercicios específicos de ojos, cabeza y cuerpo para reducir el vértigo, los mareos, la inestabilidad y el riesgo de caídas.",
+  },
+  {
     id: "metodo-3-escuadras",
     nombre: "Método 3 Escuadras",
     descripcion:
@@ -59,10 +62,17 @@ const columnaDerecha = [
   },
 ];
 
-const columnas = [
-  { offset: 0, servicios: columnaIzquierda },
-  { offset: columnaIzquierda.length, servicios: columnaDerecha },
-];
+const SERVICIOS_POR_COLUMNA = 3;
+const columnas = Array.from(
+  { length: Math.ceil(servicios.length / SERVICIOS_POR_COLUMNA) },
+  (_, indice) => {
+    const offset = indice * SERVICIOS_POR_COLUMNA;
+    return {
+      offset,
+      servicios: servicios.slice(offset, offset + SERVICIOS_POR_COLUMNA),
+    };
+  },
+);
 ---
 
 <section
@@ -73,93 +83,92 @@ const columnas = [
 >
   <div class="servicios__interior">
     <h2 id="servicios-titulo" class="servicios__titulo fade-up">
-      ¿En qué te<br class="solo-celular" /> puedo ayudar?
+      ¿En qué te
+      <br class="solo-celular" /> puedo ayudar?
     </h2>
 
     <div class="servicios__acordeon" data-acordeon>
-      {
-        columnas.map(({ offset, servicios }) => (
-          <div class="servicios__columna">
-            {servicios.map(({ id, nombre, descripcion, enlace }, i) => {
-              const botonId = `servicio-boton-${id}`;
-              const panelId = `servicio-panel-${id}`;
-              const retraso = (0.15 + (offset + i) * 0.07).toFixed(2);
-              return (
-                <div
-                  class="servicios__item fade-up"
-                  style={`--d: ${retraso}s`}
-                  data-acordeon-item
-                  data-abierto="false"
-                >
-                  <h3 class="servicios__cabecera">
-                    <button
-                      type="button"
-                      id={botonId}
-                      class="servicios__boton"
-                      aria-expanded="false"
-                      aria-controls={panelId}
-                      data-acordeon-boton
-                    >
-                      <span class="servicios__nombre">{nombre}</span>
-                      <svg
-                        class="servicios__chevron"
-                        viewBox="0 0 24 24"
-                        width="24"
-                        height="24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.5"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <path d="M6 9l6 6 6-6" />
-                      </svg>
-                    </button>
-                  </h3>
-
-                  <div
-                    id={panelId}
-                    role="region"
-                    aria-labelledby={botonId}
-                    aria-hidden="true"
-                    class="servicios__panel"
-                    data-acordeon-panel
+      {columnas.map(({ offset, servicios }) => (
+        <div class="servicios__columna">
+          {servicios.map(({ id, nombre, descripcion, enlace }, i) => {
+            const botonId = `servicio-boton-${id}`;
+            const panelId = `servicio-panel-${id}`;
+            const retraso = (0.15 + (offset + i) * 0.07).toFixed(2);
+            return (
+              <div
+                class="servicios__item fade-up"
+                style={`--d: ${retraso}s`}
+                data-acordeon-item
+                data-abierto="false"
+              >
+                <h3 class="servicios__cabecera">
+                  <button
+                    type="button"
+                    id={botonId}
+                    class="servicios__boton"
+                    aria-expanded="false"
+                    aria-controls={panelId}
+                    data-acordeon-boton
                   >
-                    <div class="servicios__panel-interior">
-                      <p class="servicios__descripcion">{descripcion}</p>
-                      {enlace && (
-                        <a
-                          href={enlace.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          class="servicios__enlace"
+                    <span class="servicios__nombre">{nombre}</span>
+                    <svg
+                      class="servicios__chevron"
+                      viewBox="0 0 24 24"
+                      width="24"
+                      height="24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M6 9l6 6 6-6" />
+                    </svg>
+                  </button>
+                </h3>
+
+                <div
+                  id={panelId}
+                  role="region"
+                  aria-labelledby={botonId}
+                  aria-hidden="true"
+                  class="servicios__panel"
+                  data-acordeon-panel
+                >
+                  <div class="servicios__panel-interior">
+                    <p class="servicios__descripcion">{descripcion}</p>
+                    {enlace && (
+                      <a
+                        href={enlace.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="servicios__enlace"
+                      >
+                        <span>{enlace.texto}</span>
+                        <svg
+                          class="servicios__enlace-icono"
+                          viewBox="0 0 16 16"
+                          width="14"
+                          height="14"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
                         >
-                          <span>{enlace.texto}</span>
-                          <svg
-                            class="servicios__enlace-icono"
-                            viewBox="0 0 16 16"
-                            width="14"
-                            height="14"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="1.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                          >
-                            <path d="M4.5 11.5L11.5 4.5M5.5 4.5h6v6" />
-                          </svg>
-                        </a>
-                      )}
-                    </div>
+                          <path d="M4.5 11.5L11.5 4.5M5.5 4.5h6v6" />
+                        </svg>
+                      </a>
+                    )}
                   </div>
                 </div>
-              );
-            })}
-          </div>
-        ))
-      }
+              </div>
+            );
+          })}
+        </div>
+      ))}
     </div>
   </div>
 
@@ -275,8 +284,8 @@ const columnas = [
   .servicios__acordeon {
     margin-top: 72px;
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: clamp(32px, 3.75vw, 48px);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: clamp(28px, 3.125vw, 40px);
     align-items: start;
   }
 
@@ -376,7 +385,7 @@ const columnas = [
   }
 
   .servicios__descripcion {
-    padding-right: 64px;
+    padding-right: 40px;
     padding-bottom: 18px;
     font-size: 1rem;
     font-weight: var(--peso-regular);
